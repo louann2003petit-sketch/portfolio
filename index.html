@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio – Louann Petit | BUT R&T – IUT Nice Côte d’Azur</title>
+  <meta name="description" content="Portfolio académique de Louann Petit – BUT Réseaux & Télécommunications (IUT Nice). Projets, SAÉ, compétences, parcours GEII→R&T et expérience aéroport."/>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= NAV ================= -->
+  <nav class="nav">
+    <div class="container nav-wrap">
+      <div class="brand"><span class="logo" aria-hidden></span> Louann&nbsp;Petit · BUT R&T</div>
+      <div class="menu" role="navigation" aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
+        <a href="#projets">Projets & SAÉ</a>
+        <a href="#competences">Compétences</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#stage">Stage – Aéroport</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="burger" aria-controls="drawer" aria-expanded="false" id="burger">☰ Menu</button>
+    </div>
+    <div id="drawer" class="drawer" aria-hidden="true">
+      <div class="container">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+          <strong>Navigation</strong>
+        </div>
+        <a href="#accueil">Accueil</a>
+        <a href="#projets">Projets & SAÉ</a>
+        <a href="#competences">Compétences</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#stage">Stage – Aéroport</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <header id="accueil" class="hero">
+    <div class="container hero-wrap">
+      <div>
+        <h1>Étudiant BUT R&T · Parcours Cybersécurité</h1>
+        <p class="sub">IUT Nice Côte d’Azur — réseaux sécurisés, systèmes, IoT & téléphonie IP. Avec un socle GEII (électronique/indus) qui me donne une approche très terrain.</p>
+        <div class="kpi">
+          <span class="pill">📍 Nice (06)</span>
+          <span class="pill">🎓 2<sup>e</sup> année</span>
+          <span class="pill">🗓️ Stage : 8–10 semaines (période à préciser)</span>
+        </div>
+        <div class="cta">
+          <a class="btn" href="#projets">Voir mes projets</a>
+          <a class="btn secondary" href="#docs">CV & PPN</a>
+        </div>
+        <p class="meta mt-16">Centres d’intérêt : ✈️ aéronautique, 🎮 War Thunder, 🧠 IA — avec une approche pragmatique (tests, mesures, documentation).</p>
+      </div>
+      <div>
+        <div class="avatar card">
+          <!-- Image de profil -->
+          <img src="photo_portfolio.png" alt="Photo de Louann Petit">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= PROJETS ================= -->
+  <section id="projets">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Projets & SAÉ</h2>
+          <p class="sub">📌 <strong>À noter sur les SAÉ</strong> : chaque SAÉ est un projet encadré (objectif, livrables, contraintes et évaluation). J’y mets l’accent sur la méthode (cahier de tests, traces, schémas, justification des choix) autant que sur la réalisation.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card proj">
+  <span class="tag">SAÉ 2.1 / 2.2</span>
+  <h3>PHOTO_ATB · Capteur BH1750 + LoRa + Node‑RED</h3>
+  <p>Lecture du capteur BH1750 (luminosité) via Pico W, envoi LoRa → TTN (MQTT) et visualisation Node‑RED. Intégration matérielle et scripts Python/MicroPython.</p>
+  <div class="tech">
+    <span class="chip">LoRa / LoRaWAN</span>
+    <span class="chip">MQTT (TTN)</span>
+    <span class="chip">Raspberry Pi / Pico W</span>
+    <span class="chip">Python / MicroPython</span>
+    <span class="chip">Node‑RED</span>
+  </div>
+  <footer>
+    <span class="muted">Rôle : intégration & dev capteur</span>
+    <span class="muted">2024</span>
+  </footer>
+</article>
+
+        <article class="card proj">
+  <span class="tag">SAÉ 3.Cyber.03</span>
+  <h3>Infrastructure multisite sécurisée (Packet Tracer)</h3>
+  <p>Conception d’un réseau multi‑VLAN, OSPF, ACL et NAT. Durcissement, supervision et justification des choix face aux vulnérabilités potentielles.</p>
+  <div class="tech">
+    <span class="chip">Cisco IOS / ASA</span>
+    <span class="chip">VLAN / OSPFv2</span>
+    <span class="chip">ACL / NAT / PAT</span>
+    <span class="chip">IPv4 / IPv6</span>
+  </div>
+  <footer>
+    <span class="muted">Rôle : design & config</span>
+    <span class="muted">2025</span>
+  </footer>
+</article>
+
+        <article class="card proj">
+  <span class="tag">SAÉ / IoT</span>
+  <h3>SHTC3 + actionneur RGB (UCA Board)</h3>
+  <p>Lecture température/humidité (SHTC3) et pilotage d’un actionneur RGB. Calibration, seuils, messages série et tests en conditions réelles.</p>
+  <div class="tech">
+    <span class="chip">Capteurs</span>
+    <span class="chip">Arduino / C++</span>
+    <span class="chip">I2C</span>
+    <span class="chip">Tests & validation</span>
+  </div>
+  <footer>
+    <span class="muted">Rôle : dev embarqué</span>
+    <span class="muted">2024</span>
+  </footer>
+</article>
+
+        <article class="card proj">
+  <span class="tag">R316 (Cyber)</span>
+  <h3>Pentest & rapport (VM labo)</h3>
+  <p>Reconnaissance, scan, analyse de surface d’attaque et exploitation contrôlée dans un environnement de TP. Rédaction de remédiations (durcissement, patch, segmentation).</p>
+  <div class="tech">
+    <span class="chip">Nmap</span>
+    <span class="chip">Linux</span>
+    <span class="chip">Web / vulnérabilités</span>
+    <span class="chip">Reporting</span>
+  </div>
+  <footer>
+    <span class="muted">Rôle : pentest & rédaction</span>
+    <span class="muted">2025</span>
+  </footer>
+</article>
+
+        <article class="card proj">
+  <span class="tag">Réseaux (S1–S2)</span>
+  <h3>Fondamentaux réseaux (VLAN, routage, IPv6)</h3>
+  <p>Adressage CIDR, VLAN, routage statique, RIPng. Pratique Packet Tracer, captures Wireshark, SSH & durcissement de base.</p>
+  <div class="tech">
+    <span class="chip">Packet Tracer</span>
+    <span class="chip">Wireshark</span>
+    <span class="chip">SSH</span>
+    <span class="chip">IPv6</span>
+  </div>
+  <footer>
+    <span class="muted">Rôle : config & tests</span>
+    <span class="muted">2023–2024</span>
+  </footer>
+</article>
+
+        <article class="card proj">
+  <span class="tag">Téléphonie IP</span>
+  <h3>IPBX Asterisk (bases)</h3>
+  <p>Mise en place d’un IPBX Asterisk : postes SIP, plan de numérotation, appels internes et diagnostic (SIP/RTP).</p>
+  <div class="tech">
+    <span class="chip">Asterisk</span>
+    <span class="chip">SIP / RTP</span>
+    <span class="chip">Réseau</span>
+    <span class="chip">Diagnostic</span>
+  </div>
+  <footer>
+    <span class="muted">Rôle : mise en place & tests</span>
+    <span class="muted">2024–2025</span>
+  </footer>
+</article>
+
+        <article class="card proj">
+  <span class="tag">Projet perso</span>
+  <h3>Site « Gaming Vibe » (HTML/CSS/JS)</h3>
+  <p>Site responsive (top jeux, pages FPS, actus). Maquette UI, composants réutilisables, nav mobile, bonnes pratiques d’accessibilité.</p>
+  <div class="tech">
+    <span class="chip">HTML / CSS / JS</span>
+    <span class="chip">Responsive</span>
+    <span class="chip">Git</span>
+  </div>
+  <footer>
+    <span class="muted">Rôle : UI/Front</span>
+    <span class="muted">2024–2025</span>
+  </footer>
+</article>
+
+        <article class="card proj">
+  <span class="tag">GEII</span>
+  <h3>Automatisme : Ladder (chaîne de montage)</h3>
+  <p>Programmation Ladder sur logiciel industriel : séquences, temporisations, sécurités et lecture de schémas électriques.</p>
+  <div class="tech">
+    <span class="chip">Automatisme</span>
+    <span class="chip">Ladder</span>
+    <span class="chip">Logique séquentielle</span>
+    <span class="chip">Sécurité</span>
+  </div>
+  <footer>
+    <span class="muted">Rôle : logique & mise au point</span>
+    <span class="muted">2022–2024</span>
+  </footer>
+</article>
+
+        <article class="card proj">
+  <span class="tag">GEII</span>
+  <h3>Conception PCB (DesignSpark)</h3>
+  <p>Conception de circuits imprimés : schéma, routage, contraintes, vérification et préparation fabrication.</p>
+  <div class="tech">
+    <span class="chip">PCB</span>
+    <span class="chip">DesignSpark</span>
+    <span class="chip">Électronique</span>
+    <span class="chip">Routage</span>
+  </div>
+  <footer>
+    <span class="muted">Rôle : CAO & validation</span>
+    <span class="muted">2022–2024</span>
+  </footer>
+</article>
+
+        <article class="card proj">
+  <span class="tag">GEII / Réseaux</span>
+  <h3>Réseau local & câblage (projets/TP)</h3>
+  <p>Création de petits réseaux locaux et brassage/câblage (domestique et labo) avec méthodologie de test et repérage.</p>
+  <div class="tech">
+    <span class="chip">Câblage</span>
+    <span class="chip">LAN</span>
+    <span class="chip">Tests</span>
+    <span class="chip">Méthodo</span>
+  </div>
+  <footer>
+    <span class="muted">Rôle : terrain & tests</span>
+    <span class="muted">2021–2024</span>
+  </footer>
+</article>
+
+        <article class="card proj">
+  <span class="tag">Projet Java</span>
+  <h3>Atelier de fabrication : gestion de gammes</h3>
+  <p>Projet Java multi‑étapes : CRUD des gammes de production, calcul coût/durée, structure propre et interface graphique.</p>
+  <div class="tech">
+    <span class="chip">Java</span>
+    <span class="chip">POO</span>
+    <span class="chip">GUI</span>
+    <span class="chip">Calculs</span>
+  </div>
+  <footer>
+    <span class="muted">Rôle : dev & structuration</span>
+    <span class="muted">2024</span>
+  </footer>
+</article>
+
+        <article class="card proj">
+  <span class="tag">Créa</span>
+  <h3>Contenus War Thunder & overlays</h3>
+  <p>Création d’overlays streaming, miniatures et shorts. Storytelling, montage et optimisation pour formats courts (Twitch/YouTube).</p>
+  <div class="tech">
+    <span class="chip">Design</span>
+    <span class="chip">Montage</span>
+    <span class="chip">YouTube / Twitch</span>
+  </div>
+  <footer>
+    <span class="muted">Rôle : créa & montage</span>
+    <span class="muted">2024–2025</span>
+  </footer>
+</article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= COMPÉTENCES ================= -->
+  <section id="competences">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Compétences</h2>
+          <p class="sub">Synthèse des savoirs et savoir‑faire pertinents pour un stage (réseaux, systèmes, support & téléphonie IP).</p>
+        </div>
+      </div>
+
+      <div class="skills grid grid-2">
+        <div class="card skill-cat">
+          <h3>Réseaux</h3>
+          <p class="muted">Commutation, routage, adressage et sécurisation</p>
+          <div class="badges mt-8">
+            <span class="badge">VLAN / trunk</span>
+            <span class="badge">OSPFv2 · RIPng</span>
+            <span class="badge">NAT / PAT</span>
+            <span class="badge">ACL (std/extended)</span>
+            <span class="badge">IPv4 / IPv6</span>
+            <span class="badge">DHCP / DNS</span>
+            <span class="badge">SSH · Syslog</span>
+            <span class="badge">Wireshark</span>
+            <span class="badge">Cisco IOS / ASA</span>
+          </div>
+        </div>
+
+        <div class="card skill-cat">
+          <h3>Systèmes & cyber</h3>
+          <p class="muted">Administration Linux & hygiène de sécurité</p>
+          <div class="badges mt-8">
+            <span class="badge">Debian / Ubuntu</span>
+            <span class="badge">Utilisateurs & services</span>
+            <span class="badge">Durcissement basique</span>
+            <span class="badge">Supervision</span>
+            <span class="badge">Pare‑feu (bases)</span>
+          </div>
+        </div>
+
+        <div class="card skill-cat">
+          <h3>IoT & électronique (socle GEII)</h3>
+          <p class="muted">Capteurs, cartes, intégration et tests</p>
+          <div class="badges mt-8">
+            <span class="badge">Raspberry Pi 3B+</span>
+            <span class="badge">Pico W</span>
+            <span class="badge">BH1750 / SHTC3</span>
+            <span class="badge">LoRa / LoRaWAN</span>
+            <span class="badge">Node‑RED</span>
+            <span class="badge">Python / MicroPython</span>
+            <span class="badge">PCB (DesignSpark)</span>
+            <span class="badge">Schémas & câblage</span>
+          </div>
+        </div>
+
+        <div class="card skill-cat">
+          <h3>Web & outillage</h3>
+          <p class="muted">Front‑end léger et outils de production</p>
+          <div class="badges mt-8">
+            <span class="badge">HTML / CSS / JS</span>
+            <span class="badge">Responsive</span>
+            <span class="badge">Git</span>
+            <span class="badge">VS Code</span>
+            <span class="badge">Documentation</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card mt-24" style="padding:16px">
+        <h3 class="mb-0">Focus téléphonie IP (cible stage)</h3>
+        <p class="muted">Support utilisateur, traitement de tickets, VoIP, IPBX/SIP.</p>
+        <div class="badges mt-8">
+          <span class="badge">SIP / RTP (bases)</span>
+          <span class="badge">Asterisk / IPBX (notions)</span>
+          <span class="badge">QoS (principes)</span>
+          <span class="badge">Diag réseau (ping, traceroute)</span>
+          <span class="badge">Docs & tickets</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PARCOURS (refonte) ================= -->
+  <section id="parcours">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Parcours</h2>
+          <p class="sub">Je viens de <strong>GEII</strong> (électronique/indus) et je me spécialise en <strong>R&T</strong> (réseaux/cyber). Ça me donne un profil « terrain » : je comprends le matériel, les contraintes, et j’aime diagnostiquer proprement.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="card" style="padding:16px">
+          <h3>Timeline (GEII → R&T)</h3>
+          <div class="timeline">
+            <div class="t-item">
+              <div class="when">2021 – 2024</div>
+              <strong>BUT GEII</strong>
+              <div class="muted">Électronique, automatisme (Ladder), schémas & câblage, conception PCB, approche industrielle.</div>
+            </div>
+            <div class="t-item">
+              <div class="when">2024 – aujourd’hui</div>
+              <strong>BUT Réseaux & Télécoms</strong>
+              <div class="muted">VLAN, routage, IPv6, supervision, IoT, cybersécurité & téléphonie IP.</div>
+            </div>
+            <div class="t-item">
+              <div class="when">Objectif</div>
+              <strong>Stage orienté support / infra / téléphonie IP</strong>
+              <div class="muted">Tickets, diag, VoIP, réseau d’entreprise, documentation et amélioration continue.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="padding:16px">
+          <h3>Ce que GEII apporte à mon profil R&T</h3>
+          <ul>
+            <li><strong>Compréhension du terrain</strong> : câblage, contraintes matérielles, intégration.</li>
+            <li><strong>Méthode</strong> : tests, mesures, dépannage, documentation.</li>
+            <li><strong>Polyvalence</strong> : passer d’un problème matériel à un problème réseau/système.</li>
+            <li><strong>Communication</strong> : expliquer simplement une panne / une solution.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STAGE AÉROPORT ================= -->
+  <section id="stage">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Stage – Aéroport de Nice</h2>
+      
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="card" style="padding:16px">
+          <h3>Expérience (février → avril 2024)</h3>
+          <p>J’ai participé à la <strong>configuration</strong> et à l’<strong>intégration</strong> de switchs <strong>Hirschmann</strong> et de caméras IP <strong>Axis</strong>, au sein des unités réseaux / informatique industrielle.</p>
+          <div class="badges mt-8">
+            <span class="badge">Switching (industrie)</span>
+            <span class="badge">Caméras IP</span>
+            <span class="badge">Intégration</span>
+            <span class="badge">Rigueur & traçabilité</span>
+          </div>
+          <p class="muted mt-8">À compléter : 2–3 exemples concrets (ce que tu as configuré, tests réalisés, environnements / contraintes).</p>
+        </div>
+
+        <div class="card" style="padding:16px">
+          <h3>Ce que je recherche</h3>
+          <ul>
+            <li>Un stage en <strong>support / réseaux / infra</strong> (et si possible <strong>téléphonie IP</strong>).</li>
+            <li>Du <strong>diagnostic</strong>, de la <strong>configuration</strong> et de la <strong>documentation</strong> (procédures, tickets, schémas).</li>
+            <li>Un environnement où la <strong>disponibilité</strong> et la <strong>sécurité</strong> sont critiques (comme l’aéroport).</li>
+          </ul>
+          <div class="cta mt-16">
+            <a class="btn" href="#contact">Me contacter</a>
+            <a class="btn secondary" href="#docs">Voir mon CV</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DOCUMENTS & PPN ================= -->
+  <section id="docs">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Documents & programme (PPN)</h2>
+          <p class="sub">CV et documents utiles. Ajoute ici tes PDF (PPN officiel, rapports SAÉ, etc.).</p>
+        </div>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card proj">
+          <span class="tag">PDF</span>
+          <h3>CV</h3>
+          <p>Version étudiante orientée réseaux/cyber + mise en avant GEII.</p>
+          <footer>
+            <a href="CV_LOUANN_PETIT-1.pdf">Télécharger</a>
+            <span class="muted">à jour</span>
+          </footer>
+        </article>
+
+        <article class="card proj">
+          <span class="tag">PPN</span>
+          <h3>Programme national (PPN)</h3>
+          <p>Ajoute ici le PDF du programme BUT R&T (PPN) pour référence (compétences, SAÉ, ressources).</p>
+          <footer>
+            <a href="PPN_BUT_RT.pdf" aria-disabled="true">Ajouter le lien</a>
+            <span class="muted">placeholder</span>
+          </footer>
+        </article>
+
+        <article class="card proj">
+          <span class="tag">SAÉ</span>
+          <h3>Rapports & fiches projets</h3>
+          <p>Rapports, schémas, configs anonymisées (Packet Tracer, IoT, cyber…).</p>
+          <footer>
+            <a href="#" aria-disabled="true">Ajouter le lien</a>
+            <span class="muted">à compléter</span>
+          </footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact">
+    <div class="container grid grid-2">
+      <div>
+        <h2>Contact</h2>
+        <p>N’hésitez pas à me joindre pour un stage ou un échange technique.</p>
+        <ul>
+          <li>Email : <a href="mailto:louann2003.petit@gmail.com">louann2003.petit@gmail.com</a></li>
+          <li>Ville : Nice (06)</li>
+          <li>LinkedIn : <a href="https://www.linkedin.com/in/louann-petit/">/in/louann-petit</a></li>
+        </ul>
+        <p class="muted">Pense à remplacer/compléter si tu veux un mail universitaire ou un GitHub.</p>
+      </div>
+      <form class="card" style="padding:16px" onsubmit="event.preventDefault(); alert('Merci ! Votre message a été simulé localement.');">
+        <h3>Me laisser un message</h3>
+        <label>Votre nom<br><input required class="rounded" style="width:100%;padding:10px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.03);color:var(--text)"/></label>
+        <label class="mt-8">Votre email<br><input type="email" required class="rounded" style="width:100%;padding:10px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.03);color:var(--text)"/></label>
+        <label class="mt-8">Message<br><textarea required rows="5" class="rounded" style="width:100%;padding:10px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.03);color:var(--text)"></textarea></label>
+        <button class="btn mt-16" type="submit">Envoyer</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site">
+    <div class="container">
+      © <span id="year"></span> Louann&nbsp;Petit — BUT Réseaux & Télécoms · IUT Nice Côte d’Azur
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const id=a.getAttribute('href');
+        if(id.length>1){
+          const el=document.querySelector(id);
+          if(el){
+            e.preventDefault();
+            window.scrollTo({top:el.offsetTop-60,behavior:'smooth'});
+            // close drawer on mobile
+            drawer.classList.remove('open');
+            burger.setAttribute('aria-expanded','false');
+            drawer.setAttribute('aria-hidden','true');
+          }
+        }
+      })
+    })
+
+    // Mobile drawer
+    const burger=document.getElementById('burger');
+    const drawer=document.getElementById('drawer');
+    const closeDrawer=document.getElementById('closeDrawer');
+    burger?.addEventListener('click',()=>{
+      const open=drawer.classList.toggle('open');
+      burger.setAttribute('aria-expanded', String(open));
+      drawer.setAttribute('aria-hidden', String(!open));
+    });
+    closeDrawer?.addEventListener('click',()=>{
+      drawer.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      drawer.setAttribute('aria-hidden','true');
+    });
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
